@@ -62,7 +62,7 @@
 
         <pdfbox.version>2.0.32</pdfbox.version>
         <commonmark.version>0.22.0</commonmark.version>
-        <apache-tika.version>2.9.1</apache-tika.version>
+        <apache-tika.version>3.2.2</apache-tika.version>
         <oapi-sdk.version>2.3.7</oapi-sdk.version>
         <github-api.version>1.318</github-api.version>
         <apache.poi.version>5.2.5</apache.poi.version>
@@ -72,7 +72,7 @@
         <okhttp3.version>4.12.0</okhttp3.version>
         <gpdb20160503.version>3.0.0</gpdb20160503.version>
         <aliyun-sdk-ha3engine-vector.version>1.1.8</aliyun-sdk-ha3engine-vector.version>
-        <opennlp-tools.version>2.3.3</opennlp-tools.version>
+        <opennlp-tools.version>2.5.9</opennlp-tools.version>
         <alibabacloud-alimt20181012.version>1.0.2</alibabacloud-alimt20181012.version>
         <jsoup-version>1.18.1</jsoup-version>
         <dingtalk-sdk-version>2.1.68</dingtalk-sdk-version>
@@ -80,9 +80,9 @@
         <kuaidi100.version>1.0.15</kuaidi100.version>
         <larksiute-open-api.version>2.4.0</larksiute-open-api.version>
         <hutool-version>5.8.32</hutool-version>
-        <hutool-extra.version>5.8.20</hutool-extra.version>
+        <hutool-extra.version>5.8.40</hutool-extra.version>
         <pinyin4j.version>2.5.1</pinyin4j.version>
-        <commons-io.version>2.13.0</commons-io.version>
+        <commons-io.version>2.14.0</commons-io.version>
     </properties>
 
     <organization>
